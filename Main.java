@@ -410,7 +410,7 @@ void menuProductes() {
 // ----------------------------------------------------------------------------
 
 void menuVendes() {
-    avis("Mòdul de Vendes i Facturació pendent d'implementar (Etapa 3 · Tasques 9 a 12).");
+    avis("MMMMMòdul de Vendes i Facturació pendent d'implementar (Etapa 3 · Tasques 9 a 12).");
 }
 
 void llistarVendes(int clientId, int producteId, String filtre) {
